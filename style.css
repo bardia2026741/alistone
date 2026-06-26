@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:"Vazirmatn",sans-serif;
+
+    background:url("background.png") center center/cover no-repeat fixed;
+
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.overlay{
+
+    width:700px;
+    padding:45px;
+
+    background:rgba(0,0,0,.55);
+
+    border:2px solid #cda45e;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    color:white;
+
+    backdrop-filter:blur(6px);
+
+}
+
+h1{
+
+    color:#d8b36b;
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+    letter-spacing:2px;
+
+}
+
+h2{
+
+    font-size:35px;
+
+    color:#fff;
+
+    margin-bottom:25px;
+
+}
+
+p{
+
+    font-size:22px;
+
+    line-height:2;
+
+}
+
+.contact{
+
+    margin-top:35px;
+
+    border-top:1px solid #cda45e;
+
+    padding-top:25px;
+
+}
+
+.contact h3{
+
+    color:#d8b36b;
+
+    margin-bottom:15px;
+
+}
+
+.contact p{
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+footer{
+
+    margin-top:40px;
+
+    color:#d8b36b;
+
+    font-size:28px;
+
+}
